@@ -1,0 +1,12 @@
+model_name: "meta-llama/Llama-2-7b-hf"  # Or any HuggingFace model
+train_batch_size: 2
+eval_batch_size: 2
+learning_rate: 5e-5
+num_train_epochs: 3
+log_steps: 50
+save_dir: "./checkpoints"
+
+data:
+  raw_data_path: "./data/raw/domain_texts.json"
+  processed_data_path: "./data/processed/processed.json"
+  prompt_template: "./data/prompts/prompt_template.txt"
